@@ -1,0 +1,26 @@
+body {
+    background-color: burlywood;
+}
+
+#container {
+    display: flex;
+    justify-content: center;
+}
+
+#pictures {
+    font-size: 500px;
+}
+
+.btn {
+    border: none;
+    font-size: 30px;
+    color: black;
+    background-color: cadetblue;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+@media all and (max-width: 800px) {
+    #pictures {
+        width: 200px;
+    }
+}
